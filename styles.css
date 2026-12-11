@@ -12,6 +12,11 @@ body {
   flex-direction: row;
   justify-content: space-between;
   background-color: #1F2937;
+  padding: 0 200px;
+}
+
+.header {
+  padding-bottom: 80px;
 }
 
 .footer {
@@ -21,6 +26,7 @@ body {
 .container-one {
   background-color: #1F2937;
 }
+
 
 .links {
   display: flex;
@@ -43,6 +49,7 @@ ul {
   color: #F9FAF8;
   font-weight: 900;
   margin: 0;
+  padding: 0;
 }
 
 .hero-secondary {
@@ -51,25 +58,36 @@ ul {
 
 .hero-secondary,
 .links,
-.footer {
+.footer,
+.placeholder {
   font-size: 18px;
   color: #E5E7EB; 
 }
 
 .hero-content {
   display: flex;
+  margin: 0 200px;
+  padding-bottom: 80px;
+}
+
+.hero-content div {
+  flex: 1 1 auto;
 }
 
 .placeholder {
   display: flex;
-  flex: 1;
-  background-color: grey;
+  height:200px;
+  width: 600px; 
+  justify-content: center;
+  align-items: center;;
+  background-color: slategray;
 }
 
 .hero-text {
-  display: flex;
-  flex-wrap: wrap;
-  flex: 1;
+  height:200px;
+  width: 600px;
+  margin-right: 24px;
+
 }
 
 
