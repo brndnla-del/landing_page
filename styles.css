@@ -125,4 +125,24 @@ button {
   margin: 36px 0;
 }
 
+.information {
+  display: flex;
+  justify-content: center;
+}
 
+.item {
+  margin: 0 30px;
+}
+.box {
+  width: 160px;
+  height: 160px;
+  border: 3px solid #4285F4;
+  border-radius: 8px;
+}
+
+.item .text {
+  width: 160px;
+  text-align: center;
+  color: #1F2937;
+  margin-top: 6px;
+}
