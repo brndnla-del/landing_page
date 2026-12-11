@@ -105,7 +105,7 @@ a {
   padding-right: 42px;
 }
 
-button {
+.hero-content button {
   font-family: Roboto, sans-serif;
   font-size: 18px;
   font-weight: bold;
@@ -172,3 +172,22 @@ button {
   font-weight: bold;
   font-size: 18px;
 }
+
+.container-four {
+  display: flex;
+  flex-direction: column;
+}
+
+.container-four .container {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.sign-up-box {
+  background-color: #4285F4;
+}
+
+
