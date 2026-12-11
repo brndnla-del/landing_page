@@ -16,7 +16,7 @@ body {
 }
 
 .header {
-  padding-bottom: 130px;
+  padding-bottom: 80px;
 }
 
 .footer {
@@ -27,9 +27,7 @@ body {
   background-color: #1F2937;
 }
 
-.container-one {
-  height: 576px;
-}
+.container-one,
 .container-two,
 .container-three,
 .container-four {
@@ -124,7 +122,7 @@ button {
   color: #1F2937;
   font-weight: 900;
   text-align: center;
-  margin: 36px 0;
+  margin: 48px 0;
 }
 
 .information {
