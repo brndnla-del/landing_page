@@ -16,7 +16,7 @@ body {
 }
 
 .header {
-  padding-bottom: 80px;
+  padding-bottom: 130px;
 }
 
 .footer {
@@ -27,7 +27,9 @@ body {
   background-color: #1F2937;
 }
 
-.container-one,
+.container-one {
+  height: 576px;
+}
 .container-two,
 .container-three,
 .container-four {
