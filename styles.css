@@ -96,7 +96,7 @@ a {
   width: 800px; 
   justify-content: center;
   align-items: center;;
-  background-color: slategray;
+  background-color: rgb(113, 121, 124);
 }
 
 .hero-text {
