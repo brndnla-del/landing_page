@@ -37,10 +37,16 @@ ul {
   color: #F9FAF8;
   font-weight: bold;
 }
+
 .hero-main-text {
   font-size: 48px;
   color: #F9FAF8;
   font-weight: 900;
+  margin: 0;
+}
+
+.hero-secondary {
+  margin: 0;
 }
 
 .hero-secondary,
@@ -49,4 +55,21 @@ ul {
   font-size: 18px;
   color: #E5E7EB; 
 }
+
+.hero-content {
+  display: flex;
+}
+
+.placeholder {
+  display: flex;
+  flex: 1;
+  background-color: grey;
+}
+
+.hero-text {
+  display: flex;
+  flex-wrap: wrap;
+  flex: 1;
+}
+
 
