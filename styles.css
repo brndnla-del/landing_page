@@ -146,3 +146,29 @@ button {
   color: #1F2937;
   margin-top: 6px;
 }
+
+.container-three {
+  background-color: #E5E7EB;
+  display: flex;
+}
+
+.container-three .container {
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+.quote {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 300;
+  font-style: italic;
+}
+
+.author {
+  align-self: end;
+  padding-right: 36px;
+  font-weight: bold;
+  font-size: 18px;
+}
