@@ -42,12 +42,16 @@ body {
 
 .links {
   display: flex;
-  gap: 12px;
+  gap: 24px;
 }
 
 ul {
   list-style-type: none;
   padding: 0;
+}
+
+a {
+  text-decoration: none;
 }
 
 .logo-text {
@@ -71,7 +75,8 @@ ul {
 .hero-secondary,
 .links,
 .footer,
-.placeholder {
+.placeholder,
+a {
   font-size: 18px;
   color: #E5E7EB; 
 }
@@ -87,7 +92,7 @@ ul {
 
 .placeholder {
   display: flex;
-  height:250px;
+  height:220px;
   width: 600px; 
   justify-content: center;
   align-items: center;;
