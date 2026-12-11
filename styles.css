@@ -117,4 +117,12 @@ button {
   margin-top: 12px;
 }
 
+.info-heading {
+  font-size: 36px;
+  color: #1F2937;
+  font-weight: 900;
+  text-align: center;
+  margin: 36px 0;
+}
+
 
