@@ -93,7 +93,7 @@ a {
 .placeholder {
   display: flex;
   height:220px;
-  width: 600px; 
+  width: 800px; 
   justify-content: center;
   align-items: center;;
   background-color: slategray;
@@ -101,7 +101,7 @@ a {
 
 .hero-text {
   height:250px;
-  width: 600px;
+  width: 800px;
   padding-right: 42px;
 }
 
@@ -113,7 +113,7 @@ a {
   border: none;
   border-radius: 8px;
   background: #4285F4;
-  padding: 8px 24px;
+  padding: 8px 32px;
   margin-top: 12px;
 }
 
@@ -193,7 +193,7 @@ a {
   display: flex;
   justify-content: center;
   align-items: center;
-  gap: 260px;
+  gap: 240px;
   border-radius: 8px;
 }
 
@@ -206,4 +206,18 @@ a {
 .sign-up-box p {
   margin: 0;
   color: #E5E7EB; 
+}
+
+.sign-up-box button {
+  font-family: Roboto, sans-serif;
+  font-size: 18px;
+  color: #F9FAF8;
+  border: 2px solid #F9FAF8; 
+  border-radius: 8px;
+  background: #4285F4;
+  padding: 8px 32px;
+  margin-top: 12px;
+}
+.footer {
+  padding: 32px;
 }
